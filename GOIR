@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexus Games — Demo</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:#071028;color:#eaf3ff;display:flex;align-items:center;justify-content:center;padding:28px}
+  .card{width:100%;max-width:720px;background:linear-gradient(180deg,#071428 0%,#081827 100%);padding:20px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,.6)}
+  header{display:flex;gap:14px;align-items:center}
+  .logo{width:68px;height:68px;border-radius:10px;background:linear-gradient(135deg,#6ee7b7,#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#022;font-size:22px}
+  h1{margin:0;font-size:20px}
+  .muted{color:#9fb0c6;font-size:13px;margin-top:6px}
+  .game{display:grid;grid-template-columns:180px 1fr;gap:14px;margin-top:16px;align-items:start}
+  .game img{width:100%;border-radius:8px;display:block}
+  .game h2{margin:0 0 6px 0;font-size:18px}
+  .desc{color:#cfe7ff;font-size:14px;line-height:1.4}
+  .dev{margin-top:10px;color:#9fb0c6;font-size:13px}
+  .actions{margin-top:14px}
+  .btn{background:linear-gradient(90deg,#7dd3fc,#a78bfa);border:none;padding:10px 14px;border-radius:10px;font-weight:700;color:#022;text-decoration:none;display:inline-block}
+  footer{margin-top:16px;color:#6f8aa5;font-size:12px;text-align:center}
+  @media(max-width:560px){.game{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+  <div class="card" role="main">
+    <header>
+      <div class="logo" aria-hidden>NG</div>
+      <div>
+        <h1 id="siteTitle">Nexus Games</h1>
+        <div class="muted" id="siteTag">Независимая инди-студия — делаем простые и полезные игры.</div>
+      </div>
+    </header>
+
+    <div class="game" aria-labelledby="gameTitle">
+      <!-- Картинка — встраиваем SVG (замени на свой URL или другой SVG при желании) -->
+      <div>
+        <img alt="Обложка игры" src='data:image/svg+xml;utf8,
+        <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="%2360a5fa"/>
+              <stop offset="1" stop-color="%237dd3fc"/>
+            </linearGradient>
+          </defs>
+          <rect width="100%" height="100%" fill="%23071328"/>
+          <rect x="40" y="40" width="560" height="280" rx="16" fill="url(%23g)" opacity="0.95"/>
+          <text x="320" y="160" font-size="36" font-family="Arial" fill="%2300141c" text-anchor="middle">PIXEL RUNNER</text>
+          <text x="320" y="205" font-size="16" font-family="Arial" fill="%2300141c" text-anchor="middle">Аркада от Nexus Games</text>
+        </svg>'>
+      </div>
+
+      <div>
+        <h2 id="gameTitle">Pixel Runner</h2>
+        <p class="desc" id="gameDesc">
+          Pixel Runner — короткая аркадная игра на реакцию и рефлексы. Простое управление, пиксельная графика и уровень на 3–5 минут.
+        </p>
+
+        <div class="dev" id="devInfo">
+          Разработчик: <strong>Nexus Games</strong>. Мы создаём небольшие инди-проекты: обучающие мини-игры и аркады для веба и мобильных устройств.
+        </div>
+
+        <div class="actions">
+          <!-- Замените ссылку ниже на реальную Steam-страницу вашей игры -->
+          <a class="btn" id="steamLink" href="https://store.steampowered.com/" target="_blank" rel="noopener">Купить в Steam</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Чтобы поменять текст или ссылку, откройте этот файл в блокноте и измените содержимое элементов: <code>siteTitle, siteTag, gameTitle, gameDesc, devInfo, steamLink.href</code>.
+    </footer>
+  </div>
+</body>
+</html>
